@@ -42,7 +42,7 @@ RecordList::addRecord(const std::string& newDescription,
 bool
 RecordList::viewRecord()
 {
-    // We don't need this function maybe.
+    // Placeholder: records are displayed by the view screens.
     return true;
 }
 
